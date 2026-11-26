@@ -1,0 +1,10 @@
+# Build da janela de configurações (CMake)
+build/
+modulos/settings/build/
+compile_commands.json
+
+# IDE / sistema
+.idea/
+.DS_Store
+*.swp
+*~
