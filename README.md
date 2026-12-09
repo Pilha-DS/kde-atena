@@ -43,7 +43,13 @@ o tom mais escuro é `#07080b` (7,8,11). O conteúdo usa exatamente essa cor;
 janela (`#101218`), cabeçalhos (`#13151c`), botões (`#191c24`) e a variante
 alternada (`#21242d`) sobem a partir dela, então as superfícies ainda se
 distinguem sem sombra. Texto principal em `#e8f0f1` (17,3:1 de contraste);
-seleção em `#0d7a8c` com texto branco (5,0:1).
+seleção no âmbar profundo `#8a5a00` com texto branco (5,9:1).
+
+O **acento é o âmbar do Atena (`#f0b429`)** e é usado em foco, link e destaque
+(10:1 sobre a janela). É por ele que os apps que seguem o Plasma — Jotter, Docs,
+Agenda, Atena Sync e o tema *System* do @Search — ficam âmbar sem guardar hex
+próprio. As regras de uso (e o que não fazer) estão em
+[`documents/Atena-Layout-Cores.md`](../documents/Atena-Layout-Cores.md).
 
 | O que | Onde |
 | --- | --- |
